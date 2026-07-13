@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Matt Bingham | Seattle REALTOR® | Schedule a Consultation</title>
+  <meta name="description" content="Contact Matt Bingham, REALTOR® with eXp Realty in Seattle. Schedule a buyer or seller consultation, ask a question about the market, or start your home search or valuation.">
+  <link rel="canonical" href="https://matthewbingham.com/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Matt Bingham | Seattle REALTOR®">
+  <meta property="og:description" content="Schedule a consultation with Matt Bingham, REALTOR® with eXp Realty in Seattle, Washington.">
+  <meta property="og:url" content="https://matthewbingham.com/contact.html">
+  <meta property="og:image" content="https://matthewbingham.com/images/seattle-skyline.jpg">
+  <meta name="theme-color" content="#101315">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Matt Bingham, REALTOR with eXp Realty — home">
+        <span class="brand-name">Matt Bingham</span>
+        <span class="brand-tag">REALTOR® · eXp Realty · Seattle</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="search-homes.html">Search Homes</a>
+        <a href="home-valuation.html">Home Valuation</a>
+        <a href="sell.html">Sell</a>
+        <a href="buy.html">Buy</a>
+        <a href="neighborhoods.html">Neighborhoods</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a class="nav-cta" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero hero-page">
+      <div class="hero-inner">
+        <p class="eyebrow on-dark">Let's Talk</p>
+        <h1>Start with a conversation.</h1>
+        <p class="hero-sub">Buying, selling, investing, or just weighing options — tell me where you are in the process and I'll give you a straight read on next steps. No pressure, no obligation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split" style="align-items:start;">
+
+          <div>
+            <p class="eyebrow">Send a Message</p>
+            <h2>Tell me about your plans</h2>
+            <form id="contact-form" class="form-grid" action="#" method="post">
+              <!--
+                This is a static site with no backend. Submitting this form opens the
+                visitor's email app with a message to matthew.bingham@exprealty.com
+                pre-filled from the fields below (see script.js). Nothing is sent by
+                the website itself. To upgrade later, connect a form service
+                (Formspree, BoldTrail lead capture, etc.) by setting the form action
+                and removing the mailto handler in script.js.
+              -->
+              <div class="form-field">
+                <label for="cf-name">Full name</label>
+                <input type="text" id="cf-name" name="name" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="cf-email">Email address</label>
+                <input type="email" id="cf-email" name="email" autocomplete="email" required>
+              </div>
+              <div class="form-field">
+                <label for="cf-phone">Phone (optional)</label>
+                <input type="tel" id="cf-phone" name="phone" autocomplete="tel">
+              </div>
+              <div class="form-field">
+                <label for="cf-interest">I'm interested in</label>
+                <select id="cf-interest" name="interest">
+                  <option value="buying">Buying a home</option>
+                  <option value="selling">Selling a home</option>
+                  <option value="both">Buying and selling</option>
+                  <option value="investing">Investment property</option>
+                  <option value="question">A market question</option>
+                </select>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" required></textarea>
+              </div>
+              <div class="form-field form-field--full">
+                <button type="submit" class="btn btn-brass">Send via Your Email App</button>
+              </div>
+            </form>
+
+            <p id="form-status" class="form-status" tabindex="-1" role="status">
+              Your email app should now be open with your message pre-filled and addressed to <strong>matthew.bingham@exprealty.com</strong> — press Send there to deliver it. If nothing opened, email <a href="mailto:matthew.bingham@exprealty.com?subject=Seattle%20Real%20Estate%20Inquiry">matthew.bingham@exprealty.com</a> directly.
+            </p>
+
+            <div class="form-notice">
+              <strong>How this works:</strong> the button above opens your email app with your message pre-filled — your message isn't sent until you press Send there. Prefer to write it yourself?
+              <div class="btn-row">
+                <a class="btn" href="mailto:matthew.bingham@exprealty.com?subject=Seattle%20Real%20Estate%20Inquiry">Email Matt Directly</a>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow">Other Ways to Connect</p>
+            <h2>Reach out however suits you</h2>
+            <div class="card contact-card" style="margin-bottom:20px;">
+              <div class="contact-person">
+                <img class="contact-photo" src="images/matt-bingham.jpg" alt="Matt Bingham, REALTOR® with eXp Realty" width="96" height="96" loading="lazy">
+                <div>
+                  <h3 style="margin-bottom:0.1em;">Matt Bingham</h3>
+                  <p class="coords" style="margin-bottom:0;">REALTOR® · eXp Realty</p>
+                </div>
+              </div>
+              <h3>Call or text</h3>
+              <p><a href="tel:+12063996071">206-399-6071</a></p>
+              <h3>Email</h3>
+              <p><a href="mailto:matthew.bingham@exprealty.com">matthew.bingham@exprealty.com</a></p>
+              <h3>Facebook</h3>
+              <p><a href="https://www.facebook.com/binghamteam/" target="_blank" rel="noopener">facebook.com/binghamteam</a></p>
+              <h3>Brokerage office</h3>
+              <p>eXp Realty · 1455 NW Leary Way, Suite 400, Seattle, WA 98107</p>
+              <h3>Service area</h3>
+              <p style="margin-bottom:0;">Seattle, Washington and the greater Puget Sound region, including the Eastside.</p>
+            </div>
+            <div class="card">
+              <h3>Not ready to talk yet?</h3>
+              <p>Start on your own time. Browse current listings or get an instant estimate of your home's value — I'll be here when you're ready.</p>
+              <div class="btn-row" style="margin-top:0;">
+                <a class="btn btn-outline" href="search-homes.html">Search Homes</a>
+                <a class="btn btn-outline" href="home-valuation.html">Home Valuation</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band">
+      <div class="container">
+        <p class="eyebrow on-dark" style="justify-content:center;">Consultations</p>
+        <h2>Book a buyer or seller consultation</h2>
+        <p class="lead" style="margin-left:auto;margin-right:auto;">A 30-minute conversation about your goals, your timeline, and your options — and a clear picture of what working together would look like.</p>
+        <div class="btn-row">
+          <a class="btn btn-brass" href="mailto:matthew.bingham@exprealty.com?subject=Consultation%20Request">Request a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <p class="footer-name">Matt Bingham</p>
+        <p class="footer-role">REALTOR® · eXp Realty</p>
+        <p class="footer-coords">Seattle, Washington · 47.6062° N / 122.3321° W</p>
+        <p>Practical, strategy-first representation for Seattle home buyers and sellers.</p>
+        <span class="footer-logo"><img src="images/exp-realty.png" alt="eXp Realty" width="120" height="63" loading="lazy"></span>
+      </div>
+      <div>
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="search-homes.html">Search Homes</a></li>
+          <li><a href="home-valuation.html">Home Valuation</a></li>
+          <li><a href="sell.html">Sell</a></li>
+          <li><a href="buy.html">Buy</a></li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-cta">
+        <h3 class="footer-heading">Take the Next Step</h3>
+        <a class="btn btn-brass" href="search-homes.html">Search Seattle Homes</a>
+        <a class="btn btn-outline-light" href="home-valuation.html">Get a Home Valuation</a>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact Matt</a></li>
+          <li><a href="tel:+12063996071">206-399-6071</a></li>
+          <li><a href="mailto:matthew.bingham@exprealty.com">matthew.bingham@exprealty.com</a></li>
+          <li><a href="https://www.facebook.com/binghamteam/" target="_blank" rel="noopener">Facebook: @binghamteam</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal container">
+      <p class="eho-mark">Equal Housing Opportunity</p>
+      <p>Matt Bingham, REALTOR®, is a real estate broker licensed in the State of Washington (license&nbsp;#22021439) with eXp Realty, 1455 NW Leary Way, Suite 400, Seattle, WA 98107. REALTOR® is a registered trademark of the National Association of REALTORS® and identifies real estate professionals who are members and subscribe to its Code of Ethics.</p>
+      <!-- COMPLIANCE NOTE: Have your eXp managing broker confirm the exact Washington
+           real estate advertising language (firm name/license presentation and any
+           MLS/IDX attribution required by your MLS) before publishing. -->
+      <p>All information provided is deemed reliable but is not guaranteed and should be independently verified. Home search results are provided through the BoldTrail platform via eXp Realty and applicable MLS sources. Automated home valuations are estimates only, are not appraisals, and should not be relied upon as such.</p>
+      <p>This website does not provide legal, tax, or financial advice. Fair Housing and Equal Opportunity: this business is committed to compliance with all federal, state, and local fair housing laws.</p>
+      <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
+      <p>© <span data-year>2026</span> Matt Bingham · eXp Realty · Seattle, Washington real estate</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
